@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "genre": ["fantasy", "adventure"],
+    "rating": 8.0,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Мальчик узнаёт, что он волшебник, и поступает в школу магии Хогвартс."
+  },
+  {
+    "id": 2,
+    "title": "Harry Potter and the Chamber of Secrets",
+    "year": 2002,
+    "genre": ["fantasy", "adventure"],
+    "rating": 7.8,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "В Хогвартсе открывается Тайная комната, и ученики начинают превращаться в камень."
+  },
+  {
+    "id": 3,
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "genre": ["fantasy", "adventure", "drama"],
+    "rating": 8.2,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Гарри узнаёт правду о своём прошлом и беглом узнике Азкабана."
+  },
+  {
+    "id": 4,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "genre": ["fantasy", "adventure"],
+    "rating": 8.8,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Начало путешествия по уничтожению Кольца Всевластия."
+  },
+  {
+    "id": 5,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": ["sci-fi", "action"],
+    "rating": 8.7,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Человек узнаёт, что реальность — это симуляция, созданная машинами."
+  },
+  {
+    "id": 6,
+    "title": "Inception",
+    "year": 2010,
+    "genre": ["sci-fi", "thriller"],
+    "rating": 8.6,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Проникновение в сны ради внедрения идеи в подсознание."
+  },
+  {
+    "id": 7,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": ["sci-fi", "drama"],
+    "rating": 8.5,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Путешествие сквозь космос и время ради спасения человечества."
+  },
+  {
+    "id": 8,
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "genre": ["sci-fi", "neo-noir"],
+    "rating": 8.0,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Офицер Кей раскрывает тайну, способную изменить баланс мира."
+  },
+  {
+    "id": 9,
+    "title": "Alien",
+    "year": 1979,
+    "genre": ["sci-fi", "horror"],
+    "rating": 8.4,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Экипаж космического корабля сталкивается с враждебной формой жизни."
+  },
+  {
+    "id": 10,
+    "title": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "genre": ["sci-fi", "action"],
+    "rating": 8.6,
+    "image": "src/img/Harry-Potter-and-the-Philosopher's-Stone.jpg",
+    "description": "Киборг защищает будущего лидера сопротивления от машины-убийцы."
+  }
+]
