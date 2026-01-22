@@ -1,39 +1,34 @@
-### Zybki
-Сервис для работы с коллекцией фильмов (сериалов, аниме и тд),
+# Zybki
+Сервис для работы с коллекцией фильмов,
 с возможностью сохранять и подбирать для просмотров лучшее.
 
-### Object movies
-<pre><code>[{
-id: number,
-title: string,
-year: number,
-genre: string[],
-rating: number,
-image: string,
-description: string
-},
-{
-like: false,
-userRating: number,
-bookMark: false,
-watched: false,
-planned: false
-}]</code></pre>
+## **Структура пользователя:**
+- id - инкрементал интеджер (твой собственный от 1 до бесконеч)
+- userName - логин (псевдоним)
+- telegramId - tg id
+- avatar - путь к картинке (на локальном сервере)
+- join_date - когда зарегался (когда первый раз зашел)
+- auth_date - последняя авторизация
 
-### Object user
-<pre><code>{
-id: number,
-userName: string,
-tgId: bigInt,
-avatar: string,
-join_date: string,
-auth_date: string
-}</code></pre>
+## **Структура карточки фильма:**
+- id
+- title
+- year
+- genre
+- rating
+- image
+- description
+### Buttons/UI:
+- like
+- user rating
+- bookmark
+- watched
+- planned
 
 ### Frontend
 Рендер контента
 
 ### Backend
 - API для работы с фильмами
-- DB для работы с фильмами (много разных)
 - аворизация
+- DB для работы с фильмами
