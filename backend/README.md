@@ -36,13 +36,13 @@ data-request-access="write"&gt;
 Фильтрация → GET /movies?genre=fantasy&rating=8
 ---
 
-### БД (база данных)
+# DB БД (база данных)
 ### Tasks db:
 - [ ] Knex Migrations "миграции" (потом)
 - [ ] sequelize (CRUD for REST API), "ORM", заменяет миграции?
 - сделать конфиг под базу данных
 - Доменная модель (Domain Model)
-- [ ] описать остальные модели
+- [x] описать остальные модели (возможно не правильно описал)
 - [ ] создать под каждую модель репозиторий (CRUD)
 
 ### Task DB:
@@ -88,10 +88,20 @@ avatar: string,
 join_date: string,
 auth_date: string
 }</code></pre>
+---
 
-
+### Про БД
+### Структура обертки над БД
+<pre>
+- Модель (models) = структура (object model)
+- Репозиторий = доступ (get/post)
+- Сервис (service) = смысл (rule)
+</pre>
+---
 
 ### Join запрос (чо эта)
+
+## Команды для БД
 
 ### Запуск PG
 `sudo systemctl start postgresql`
